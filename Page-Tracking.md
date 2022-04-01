@@ -13,3 +13,13 @@ export default function (context, inject) {
 }
 ````
 The `startPageTracking` method loads in the `page.track` calls.
+
+## The Router
+
+Inside the `startPageTracking` method we hook into the `app.router` and from here we push a page event whenever the route changes.
+
+````
+app.router.afterEach((to, from) => {
+  // Push the page call.
+})
+````
