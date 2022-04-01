@@ -1,0 +1,1 @@
+The nuxt-segment package is package which uses `dansmaculotte/nuxt-segment` package as a base but changes the way pages work to allow us to leverage segment better.
