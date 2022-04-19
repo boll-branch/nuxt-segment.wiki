@@ -18,3 +18,27 @@ There's two main steps for the version control by using the GIT specific commit 
 ![image](https://user-images.githubusercontent.com/32519106/163942209-c26d63c9-f707-476d-aa3e-14805b666ad2.png)
 
 # Versioning on the Nacelle site repo
+
+Now that you have your new version of the `nuxt-segment` app and it has a version tag applied to it you can create a new branch in the `nacelle-boll-branch` repo that references this version.
+
+There's two ways you can get NPM to install the new version.
+
+## NPM Install (Preferred Method)
+1. From the terminal just run `npm install https://github.com/boll-branch/nuxt-segment.git#vX.X.X` replacing `X.X.X` with your new version.
+1. This will force npm to run the install and look for that specific version through the commit hash version.
+1. Once installed, confirm you see the `package.json` and `package.lock` file as uncommitted files. Make sure you commit both and npm can be very lazy and when you don't have an updated lock file, Vercel never seems to pull the latest version.
+
+## Package.json Change
+1. Head to `package.json` and manually change the `"@dansmaculotte/nuxt-segment": "https://github.com/boll-branch/nuxt-segment.git#vX.X.X"` to reference the new version.
+1. Once change you can run `npm install` or `npm i` as normal.
+1. Like before, confirm you have a new package.json file.
+1. Sometimes this again might not update, and in those instances using the preferred method above seems to force npm to update the lock file more consistently. 
+
+# Developing Locally
+
+If you are making some small changes, you can just run your code changes and push to master with a patch tag and then run `npm install` locally to pull those changes.
+
+When making a lot of changes or some more complex and you don't want to be constantly pushing to master with tags - then you can use `npm link`.
+
+This will create a symlink to your npm package which you can reference globally. 
+ 
