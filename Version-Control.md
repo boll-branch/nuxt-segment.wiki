@@ -48,4 +48,3 @@ This will create a symlink to your npm package which you can reference globally.
 
 ## Removing the link
 When you no longer want the link to work you need to un `npm rm --global foo` and replace `foo` with the name of the package. You need to remember the `--global` flag as the symlink is created as a global module when you first run `link`
- 
