@@ -15,6 +15,6 @@ There's two main steps for the version control by using the GIT specific commit 
   * `git push origin <tag_name>` to push the specific tag along with the commit.
 6. Now you can go to the master branch in the GIT repo and filter by that tag you've just pushed. You should see it like so:
 
-
+![image](https://user-images.githubusercontent.com/32519106/163942209-c26d63c9-f707-476d-aa3e-14805b666ad2.png)
 
 # Versioning on the Nacelle site repo
