@@ -1,4 +1,4 @@
-As the Nuxt Segment package is a fork of the `dansmaculotte/nuxt-segment` we've not got it properly set up to NPM to have their source control (something to do later down the line for sure) but we can use versioning through tags to achieve the same affect.
+As the Nuxt Segment package is a fork of the `boll-branch/nuxt-segment` we've not got it properly set up to NPM to have their source control (something to do later down the line for sure) but we can use versioning through tags to achieve the same affect.
 
 There's two main steps for the version control by using the GIT specific commit hash as the NPM package location.
 
@@ -42,7 +42,7 @@ When making a lot of changes or some more complex and you don't want to be const
 
 The command for this package would be:
 
-`npm link @dansmaculotte/nuxt-segment`
+`npm link @boll-branch/nuxt-segment`
 
 This will create a symlink to your npm package which you can reference globally. 
 
